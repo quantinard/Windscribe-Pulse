@@ -1,0 +1,6 @@
+﻿*.exe
+*.gz
+*.bak
+*.tmp
+release/
+installer/payload_*
